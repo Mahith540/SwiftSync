@@ -1,6 +1,6 @@
-# NexusChat: Scalable Real-Time Chat Engine
+# SwiftSync: Scalable Real-Time Chat Engine
 
-NexusChat is a high-performance chat system designed to scale across multiple server nodes. It solves the classic "WebSocket Scaling" problem by using **Redis Pub/Sub** as a message broker between instances.
+SwiftSync is a high-performance chat system designed to scale across multiple server nodes. It solves the classic "WebSocket Scaling" problem by using **Redis Pub/Sub** as a message broker between instances.
 
 ## 🚀 Key Features
 
@@ -41,14 +41,14 @@ When a user sends a message:
 
 ### Setup
 ```bash
-cd NexusChat
+cd SwiftSync
 docker-compose up -d
 mvn clean install
 ```
 
 ### Running the API
 ```bash
-cd nexuschat-api
+cd swiftsync-api
 mvn spring-boot:run
 ```
 

@@ -1,4 +1,4 @@
-package com.nexuschat.model;
+package com.swiftsync.model;
 
 import lombok.AllArgsConstructor;
 import lombok.Builder;

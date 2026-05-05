@@ -4,17 +4,17 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
 
-    <groupId>com.nexuschat</groupId>
-    <artifactId>nexuschat-parent</artifactId>
+    <groupId>com.swiftsync</groupId>
+    <artifactId>swiftsync-parent</artifactId>
     <version>1.0-SNAPSHOT</version>
     <packaging>pom</packaging>
 
-    <name>NexusChat: Scalable Real-Time Chat Engine</name>
+    <name>SwiftSync: Scalable Real-Time Chat Engine</name>
 
     <modules>
-        <module>nexuschat-core</module>
-        <module>nexuschat-auth</module>
-        <module>nexuschat-api</module>
+        <module>swiftsync-core</module>
+        <module>swiftsync-auth</module>
+        <module>swiftsync-api</module>
     </modules>
 
     <properties>
@@ -36,13 +36,13 @@
                 <scope>import</scope>
             </dependency>
             <dependency>
-                <groupId>com.nexuschat</groupId>
-                <artifactId>nexuschat-core</artifactId>
+                <groupId>com.swiftsync</groupId>
+                <artifactId>swiftsync-core</artifactId>
                 <version>${project.version}</version>
             </dependency>
             <dependency>
-                <groupId>com.nexuschat</groupId>
-                <artifactId>nexuschat-auth</artifactId>
+                <groupId>com.swiftsync</groupId>
+                <artifactId>swiftsync-auth</artifactId>
                 <version>${project.version}</version>
             </dependency>
         </dependencies>

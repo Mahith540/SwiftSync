@@ -1,6 +1,6 @@
-package com.nexuschat.controller;
+package com.swiftsync.controller;
 
-import com.nexuschat.model.ChatMessage;
+import com.swiftsync.model.ChatMessage;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.data.redis.core.RedisTemplate;

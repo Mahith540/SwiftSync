@@ -1,7 +1,7 @@
-package com.nexuschat.config;
+package com.swiftsync.config;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
-import com.nexuschat.model.ChatMessage;
+import com.swiftsync.model.ChatMessage;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.data.redis.connection.Message;
